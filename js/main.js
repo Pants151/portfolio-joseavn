@@ -4,6 +4,53 @@
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------------------------------------------------------------------------
+  // 0. Theme toggle (Dark default / Light option)
+  // ---------------------------------------------------------------------------
+  const rootEl = document.documentElement;
+  const themeToggle = document.getElementById('theme-toggle');
+  const themeIcon = document.getElementById('theme-icon');
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+  function applyTheme(theme) {
+    rootEl.setAttribute('data-theme', theme);
+    if (themeIcon) {
+      themeIcon.textContent = theme === 'dark' ? '☀' : '☾';
+    }
+    if (themeToggle) {
+      themeToggle.setAttribute(
+        'aria-label',
+        theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'
+      );
+    }
+    if (metaTheme) {
+      metaTheme.setAttribute('content', theme === 'dark' ? '#0b101b' : '#f1f5f9');
+    }
+  }
+
+  const savedTheme = (() => {
+    try {
+      return localStorage.getItem('portfolio-theme');
+    } catch {
+      return null;
+    }
+  })();
+
+  applyTheme(savedTheme === 'light' ? 'light' : 'dark');
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const current = rootEl.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+      const next = current === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try {
+        localStorage.setItem('portfolio-theme', next);
+      } catch {
+        // Ignore storage errors in private browsing modes
+      }
+    });
+  }
+
+  // ---------------------------------------------------------------------------
   // 1. Scroll progress bar, sticky header & timeline vertical fill
   // ---------------------------------------------------------------------------
   const header = document.getElementById('site-header');
@@ -94,13 +141,11 @@
     );
 
     revealElements.forEach((el) => revealObserver.observe(el));
-    // Guarantee hero/above-fold elements and hash jumps reveal cleanly
     window.addEventListener('hashchange', () => {
       setTimeout(revealVisibleOrPassed, 60);
     });
   }
 
-  // Fallback for language bar if user jumps straight past #formacion
   const formacionSection = document.getElementById('formacion');
   if (formacionSection && !prefersReducedMotion) {
     const langObserver = new IntersectionObserver(
@@ -181,7 +226,7 @@
   }
 
   // ---------------------------------------------------------------------------
-  // 5. Interactive specialization tabs (Backend, Cloud & IA / Multiplataforma)
+  // 5. Interactive specialization tabs
   // ---------------------------------------------------------------------------
   const tabButtons = Array.from(document.querySelectorAll('.tab-btn[role="tab"]'));
   const tabIndicator = document.getElementById('tab-indicator');

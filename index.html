@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>José Antonio Valenzuela Núñez — Junior Software Developer · Backend, Cloud &amp; IA</title>
   <meta
     name="description"
-    content="Portfolio de José Antonio Valenzuela Núñez, Junior Software Developer (DAM) en Mijas, Málaga. Experiencia en Accenture con Python, AWS Lambda, agentes de IA y desarrollo full-stack."
+    content="Portfolio de José Antonio Valenzuela Núñez, Junior Software Developer (DAM). Experiencia en Accenture con Python, AWS Lambda, agentes de IA y desarrollo full-stack."
   />
   <meta property="og:title" content="José Antonio Valenzuela Núñez — Junior Software Developer" />
   <meta
@@ -14,16 +14,16 @@
     content="Desarrollador de Aplicaciones Multiplataforma (DAM) especializado en Backend, arquitectura serverless AWS, Python y agentes de IA."
   />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#f7f5ef" />
+  <meta name="theme-color" content="#0b101b" />
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111618'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f5ef' font-family='Georgia, serif' font-style='italic' font-size='28'%3EJV%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b101b' stroke='%2338bdf8' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='monospace' font-weight='700' font-size='26'%3EJA%3C/text%3E%3C/svg%3E"
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./css/styles.css" />
@@ -35,9 +35,9 @@
 
   <header class="site-header" id="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#inicio" aria-label="José Antonio Valenzuela Núñez — Inicio">
-        <span class="brand-mark" aria-hidden="true">JV</span>
-        <span class="brand-name">José Antonio Valenzuela</span>
+      <a class="brand" href="#inicio" aria-label="José Antonio — Inicio">
+        <span class="brand-mark" aria-hidden="true">JA</span>
+        <span class="brand-name">José Antonio</span>
       </a>
 
       <nav class="site-nav" aria-label="Navegación principal">
@@ -50,6 +50,16 @@
       </nav>
 
       <div class="header-actions">
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Cambiar a modo claro"
+          title="Cambiar tema"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+
         <a
           class="btn-cv-nav"
           href="./assets/cv/CV_Jose_Antonio_Valenzuela.pdf"
@@ -95,16 +105,17 @@
   <main>
     <!-- HERO -->
     <section class="hero" id="inicio">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="shell hero-shell">
         <div class="hero-grid">
           <div class="hero-copy">
             <div class="availability-pill">
               <span class="status-dot" aria-hidden="true"></span>
-              <span>Disponible · Incorporación inmediata · Mijas / Remoto</span>
+              <span>Disponible · Incorporación inmediata</span>
             </div>
 
-            <p class="hero-kicker">JUNIOR SOFTWARE DEVELOPER · DAM · BACKEND &amp; CLOUD</p>
+            <p class="hero-kicker">&gt;_ JUNIOR SOFTWARE DEVELOPER · DAM · BACKEND &amp; CLOUD</p>
 
             <h1 class="hero-title">
               <span class="title-line">José Antonio</span>
@@ -121,9 +132,10 @@
             </p>
 
             <p class="hero-summary">
-              Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) con base previa en
-              Administración y Finanzas. Experiencia en Accenture diseñando automatizaciones serverless
-              en AWS, integraciones en Python y sistemas con agentes de Inteligencia Artificial.
+              Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) con formación
+              complementaria en finanzas. Experiencia en Accenture diseñando automatizaciones
+              serverless en AWS, integraciones en Python y sistemas con agentes de Inteligencia
+              Artificial.
             </p>
 
             <div class="hero-ctas">
@@ -144,43 +156,48 @@
 
           <aside class="hero-dossier" aria-label="Ficha de perfil técnico">
             <div class="dossier-card">
-              <span class="corner corner--tl" aria-hidden="true"></span>
-              <span class="corner corner--tr" aria-hidden="true"></span>
-              <span class="corner corner--bl" aria-hidden="true"></span>
-              <span class="corner corner--br" aria-hidden="true"></span>
-
-              <span class="floating-badge floating-badge--top">AWS Lambda · Python</span>
-              <span class="floating-badge floating-badge--bottom">Agentes IA · Docker</span>
-
-              <div class="dossier-top">
-                <span class="mono-meta">MIJAS COSTA · MÁLAGA</span>
+              <div class="dossier-bar">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="mono-meta">profile.config.json</span>
                 <span class="dossier-tag">DAM · 2026</span>
               </div>
 
-              <div class="portrait-frame">
-                <img
-                  src="./assets/img/profile.png"
-                  alt="Retrato de José Antonio Valenzuela Núñez"
-                  width="205"
-                  height="177"
-                  loading="eager"
-                />
-              </div>
+              <div class="dossier-body">
+                <div class="portrait-wrap">
+                  <div class="portrait-frame">
+                    <img
+                      src="./assets/img/profile.png"
+                      alt="Retrato de José Antonio Valenzuela Núñez"
+                      width="205"
+                      height="177"
+                      loading="eager"
+                    />
+                  </div>
+                  <div class="dossier-badges">
+                    <span class="chip-badge chip-badge--cyan">AWS Lambda · Python</span>
+                    <span class="chip-badge chip-badge--amber">Agentes IA · Docker</span>
+                  </div>
+                </div>
 
-              <dl class="dossier-specs">
-                <div class="spec-row">
-                  <dt>Objetivo</dt>
-                  <dd>Junior Backend / Cloud / Full-Stack</dd>
-                </div>
-                <div class="spec-row">
-                  <dt>Núcleo técnico</dt>
-                  <dd>Python · Java · Node.js · AWS</dd>
-                </div>
-                <div class="spec-row">
-                  <dt>Modalidad</dt>
-                  <dd>Presencial · Híbrido · Remoto</dd>
-                </div>
-              </dl>
+                <dl class="dossier-specs">
+                  <div class="spec-row">
+                    <dt>Objetivo</dt>
+                    <dd>Junior Backend / Cloud / Full-Stack</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Stack núcleo</dt>
+                    <dd>Python · Java · Node.js · AWS</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Ubicación</dt>
+                    <dd>Mijas Costa, Málaga</dd>
+                  </div>
+                </dl>
+              </div>
             </div>
           </aside>
         </div>
@@ -207,7 +224,7 @@
     </section>
 
     <!-- 01 SOBRE MÍ -->
-    <section class="section section--paper" id="sobre-mi">
+    <section class="section section--alt" id="sobre-mi">
       <div class="shell">
         <div class="section-head reveal">
           <span class="section-index">01</span>
@@ -216,25 +233,23 @@
         </div>
 
         <h2 class="section-statement reveal">
-          De la gestión administrativa a la arquitectura en la nube:
-          <em>código sólido con mentalidad resolutiva.</em>
+          Arquitectura en la nube, Backend e IA:
+          <span class="text-accent">código sólido con mentalidad resolutiva.</span>
         </h2>
 
         <div class="about-grid">
           <div class="about-copy reveal">
             <p>
-              Comencé mi formación graduándome como Técnico Superior en Administración y Finanzas en
-              el IES Los Boliches, una etapa que me aportó criterio organizativo, rigor documental y
-              orientación al negocio. Poco después decidí dar el salto hacia mi verdadera vocación:
-              el desarrollo de software.
+              Soy desarrollador junior graduado en Desarrollo de Aplicaciones Multiplataforma (DAM) en
+              el IES Fuengirola Nº1, complementado con una formación previa en Administración y
+              Finanzas en el IES Los Boliches que me aporta visión de negocio, rigor y organización.
             </p>
             <p>
-              Completé el Ciclo Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) en el
-              IES Fuengirola Nº1, complementándolo con la certificación en Python Full Stack por IBM y
-              Bejob y dos etapas de prácticas en <strong>Accenture España (Málaga PTA)</strong>. Allí
-              pasé de la consultoría tecnológica y herramientas de e-commerce a diseñar
-              automatizaciones serverless con <strong>AWS Lambda</strong>, integraciones en
-              <strong>Python</strong> y <em>swarms</em> de agentes de IA para chatbots corporativos.
+              Cuento con la certificación Python Full Stack por IBM y Bejob y dos etapas de prácticas
+              en <strong>Accenture España (Málaga PTA)</strong>. Allí pasé de la consultoría
+              tecnológica y herramientas de e-commerce a diseñar automatizaciones serverless con
+              <strong>AWS Lambda</strong>, integraciones en <strong>Python</strong> y <em>swarms</em>
+              de agentes de IA para chatbots corporativos.
             </p>
             <p>
               Soy una persona autodidacta, seria y con alta capacidad de adaptación. Busco mi primera
@@ -276,7 +291,7 @@
 
         <div class="modes reveal">
           <div class="modes-header">
-            <p class="modes-label">DOS VERTIENTES COMPLEMENTARIAS</p>
+            <p class="modes-label">ÁREAS DE ESPECIALIDAD</p>
             <div class="tablist" role="tablist" aria-label="Áreas de especialidad">
               <span class="tab-indicator" id="tab-indicator" aria-hidden="true"></span>
               <button
@@ -298,7 +313,7 @@
                 aria-controls="panel-multi"
                 tabindex="-1"
               >
-                Multiplataforma &amp; Gestión
+                Multiplataforma &amp; Finanzas
               </button>
             </div>
           </div>
@@ -376,7 +391,7 @@
             </article>
             <article class="pillar-card">
               <span class="pillar-num">04</span>
-              <h3>Administración &amp; Negocio</h3>
+              <h3>Formación en Finanzas</h3>
               <p>
                 Base de Grado Superior en Administración y Finanzas y experiencia en notaría: trato
                 con el cliente, precisión y organización operativa.
@@ -388,7 +403,7 @@
     </section>
 
     <!-- 02 EXPERIENCIA -->
-    <section class="section section--tinted" id="experiencia">
+    <section class="section section--base" id="experiencia">
       <div class="shell">
         <div class="section-head reveal">
           <span class="section-index">02</span>
@@ -397,7 +412,7 @@
         </div>
 
         <h2 class="section-statement reveal">
-          Tres entornos profesionales, <em>evolución técnica constante.</em>
+          Tres entornos profesionales, <span class="text-accent">evolución técnica constante.</span>
         </h2>
 
         <ol class="timeline" id="experience-timeline">
@@ -515,7 +530,7 @@
     </section>
 
     <!-- 03 PROYECTOS -->
-    <section class="section section--paper" id="proyectos">
+    <section class="section section--alt" id="proyectos">
       <div class="shell">
         <div class="section-head reveal">
           <span class="section-index">03</span>
@@ -524,7 +539,7 @@
         </div>
 
         <h2 class="section-statement reveal">
-          Construido con foco en <em>arquitectura, seguridad y despliegue.</em>
+          Construido con foco en <span class="text-accent">arquitectura, seguridad y despliegue.</span>
         </h2>
 
         <div class="projects-grid">
@@ -533,7 +548,7 @@
             <div class="project-feature-info">
               <div class="project-meta">
                 <span>TFG DAM · IES FUENGIROLA Nº1 · 2025–2026</span>
-                <span>FULL-STACK · TIEMPO REAL</span>
+                <span class="badge-highlight">FULL-STACK · TIEMPO REAL</span>
               </div>
 
               <h3 class="project-title">
@@ -541,7 +556,7 @@
               </h3>
 
               <p class="project-desc">
-                Aplicación web completa para que organizadores administren eventos y participantes, y
+                Aplicación web full-stack para que organizadores administren eventos y participantes, y
                 los jugadores se inscriban y sigan la progresión de los brackets en tiempo real.
                 Frontend en <strong>React.js</strong> bajo el patrón Contenedor-Presentador, API REST
                 en <strong>Node.js + Express</strong> conectada a <strong>MongoDB Atlas</strong>
@@ -549,7 +564,7 @@
                 con <strong>Docker Compose</strong>.
               </p>
 
-              <ul class="tag-list tag-list--dark">
+              <ul class="tag-list">
                 <li>React.js</li>
                 <li>Node.js</li>
                 <li>Express.js</li>
@@ -561,7 +576,7 @@
               </ul>
 
               <a
-                class="project-link project-link--light"
+                class="project-link"
                 href="https://github.com/Pants151/EasyTourney"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -679,7 +694,7 @@
     </section>
 
     <!-- 04 COMPETENCIAS -->
-    <section class="section section--tinted" id="competencias">
+    <section class="section section--base" id="competencias">
       <div class="shell">
         <div class="section-head reveal">
           <span class="section-index">04</span>
@@ -688,7 +703,7 @@
         </div>
 
         <h2 class="section-statement reveal">
-          Herramientas que domino <em>en código, nube y datos.</em>
+          Herramientas que domino <span class="text-accent">en código, nube y datos.</span>
         </h2>
 
         <div class="skills-grid">
@@ -772,7 +787,7 @@
     </section>
 
     <!-- 05 FORMACIÓN -->
-    <section class="section section--paper" id="formacion">
+    <section class="section section--alt" id="formacion">
       <div class="shell">
         <div class="section-head reveal">
           <span class="section-index">05</span>
@@ -781,7 +796,7 @@
         </div>
 
         <h2 class="section-statement reveal">
-          Perfil híbrido: <em>gestión empresarial primero, software después.</em>
+          Perfil híbrido: <span class="text-accent">Enfocado en software, con formación en finanzas</span>
         </h2>
 
         <div class="education-grid">
@@ -800,7 +815,7 @@
             <h3>Ciclo Formativo de Grado Superior en Administración y Finanzas</h3>
             <p class="edu-school">IES Los Boliches · Fuengirola, Málaga</p>
             <p class="edu-desc">
-              Contabilidad, gestión operativa, análisis financiero y procesos empresariales. Base
+              Contabilidad, fiscalidad, análisis financiero y procesos empresariales. Base
               previa de Bachillerato en Ciencias Sociales (IES Vega de Mijas).
             </p>
           </article>
@@ -845,7 +860,7 @@
   <footer class="contact-band" id="contacto">
     <div class="contact-glow" aria-hidden="true"></div>
     <div class="shell contact-shell">
-      <div class="section-head section-head--dark reveal">
+      <div class="section-head reveal">
         <span class="section-index">06</span>
         <span class="section-kicker">CONTACTO</span>
         <span class="section-rule" aria-hidden="true"></span>
@@ -855,7 +870,7 @@
 
       <p class="contact-lede reveal">
         Busco mi primera oportunidad profesional como desarrollador Junior Backend, Cloud o
-        Multiplataforma. Incorporación inmediata en Mijas, Málaga o remoto.
+        Multiplataforma. Incorporación inmediata en modalidad presencial, híbrida o remota.
       </p>
 
       <div class="email-row reveal">
@@ -866,12 +881,12 @@
       </div>
 
       <div class="contact-actions reveal">
-        <a class="btn btn--light" href="mailto:joseavn2002@gmail.com">
+        <a class="btn btn--primary" href="mailto:joseavn2002@gmail.com">
           <span>Enviar correo</span>
           <span aria-hidden="true">↗</span>
         </a>
         <a
-          class="btn btn--dark-outline"
+          class="btn btn--ghost"
           href="https://www.linkedin.com/in/jos%C3%A9-antonio-valenzuela-n%C3%BA%C3%B1ez-12516b243"
           target="_blank"
           rel="noopener noreferrer"
@@ -880,7 +895,7 @@
           <span aria-hidden="true">↗</span>
         </a>
         <a
-          class="btn btn--dark-outline"
+          class="btn btn--ghost"
           href="https://github.com/Pants151"
           target="_blank"
           rel="noopener noreferrer"
@@ -893,7 +908,7 @@
       <div class="cv-band reveal">
         <span class="cv-label">CURRÍCULUM</span>
         <a
-          class="btn btn--dark-outline btn--sm"
+          class="btn btn--ghost btn--sm"
           href="./assets/cv/CV_Jose_Antonio_Valenzuela.pdf"
           download="CV_Jose_Antonio_Valenzuela.pdf"
         >
@@ -904,7 +919,7 @@
 
       <div class="site-footer">
         <p>© 2026 José Antonio Valenzuela Núñez</p>
-        <p>Mijas Costa, Málaga · Hecho con HTML, CSS y JavaScript</p>
+        <p>Mijas Costa, Málaga · HTML, CSS y JavaScript</p>
       </div>
     </div>
   </footer>
