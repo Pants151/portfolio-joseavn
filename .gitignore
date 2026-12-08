@@ -1,0 +1,12 @@
+# Archivos fuente locales originales (ya copiados y normalizados en assets/)
+Profile.pdf
+VALENZUELA NÚÑEZ, JOSÉ ANTONIO. CV.ESPAÑOL.pdf
+myself.PNG
+
+# Entorno, SO y herramientas
+.vercel
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+*.log
